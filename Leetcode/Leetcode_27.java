@@ -15,7 +15,7 @@ public class Leetcode_27{
         int nums[] = {3,2,2,3};
         int val = 3;
         int k = removeElements(nums, val);
-        // System.out.println(Arrays.toString(nums));
+        System.out.println(Arrays.toString(Arrays.copyOf(nums, k)));
         System.out.println(k);
     }
 }

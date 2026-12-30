@@ -1,7 +1,7 @@
 import java.util.*;
 
-class Solution {
-    public int lengthOfLongestSubstring(String s) {
+public class Leetcode_3 {
+    public static int lengthOfLongestSubstring(String s) {
 
         HashSet<Character> set = new HashSet<>();
 
@@ -21,5 +21,10 @@ class Solution {
         }
 
         return maxLength;
+    }
+
+    public static void main(String[] args){
+        String s = "ApnaCollege";
+        System.out.println(lengthOfLongestSubstring(s));
     }
 }
